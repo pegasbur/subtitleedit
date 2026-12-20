@@ -1,8 +1,8 @@
 diff --git a/src/Avalonia.X11/X11Window.cs b/src/Avalonia.X11/X11Window.cs
-index cece8e8..ff75aa3 100644
+index 873ba47..195d1b0 100644
 --- a/src/Avalonia.X11/X11Window.cs
 +++ b/src/Avalonia.X11/X11Window.cs
-@@ -347,27 +347,26 @@ private void UpdateMotifHints()
+@@ -380,27 +380,26 @@ private void UpdateMotifHints()
                  || _windowDecorations == WindowDecorations.None) 
                  decorations = 0;
  
